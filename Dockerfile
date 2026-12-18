@@ -1,5 +1,5 @@
 # Use a specific version of the Python image
-FROM python:3.13.13-slim-bookworm
+FROM python:3.13-slim-trixie
 
 # Set the working directory to /app
 WORKDIR /app
